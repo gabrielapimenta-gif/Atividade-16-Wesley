@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #ffffff;
+    height: 100%;
+}
+
+header {
+    background-color: #ffbbdd;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+header .titulo h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    color: #ffffff;
+    margin-left: 20px;
+}
+
+nav {
+    background-color: #f0b0d0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 10px;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 20px;
+    margin-bottom: 60px;
+}
+
+.produto {
+    border: 1px solid #e5e5e5;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.produtoImagem {
+    padding: 10px;
+}
+
+.detalhes {
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+.detalhes p {
+    font-size: 0.9em;
+    margin-bottom: 5px;
+}
+
+.preco {
+    font-weight: bold;
+    color: #333;
+}
+
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+footer {
+    background-color: #ffbbdd;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8em;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f0b0d0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
